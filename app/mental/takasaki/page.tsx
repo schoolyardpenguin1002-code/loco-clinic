@@ -379,6 +379,21 @@ export default function MentalTakasakiPage() {
             </p>
           </div>
         </section>
+
+        {/* 8. この外来が、めざしているもの */}
+        <section className="px-6" style={{ paddingTop: "120px", paddingBottom: "120px" }}>
+          <div className="mx-auto w-full max-w-2xl">
+            <Heading en="VISION">この外来が、めざしているもの</Heading>
+            <div className="font-light leading-[2.1]">
+              <p>
+                診察室の中でできることは、実はそれほど多くありません。薬を出すことよりも、眠れているか、食べられているか、困りごとを誰かと分け合えているか。そこが整っていくときに、人は回復していきます。だからこの外来では、診察で食事や眠りの話をたくさんします。
+              </p>
+              <p>
+                そして、困りごとのすべてを医療だけで抱え込もうとはしません。職場との調整、看護師のご自宅訪問、地域の相談先や居場所。あなたの毎日を支えてくれる人や場所に、診察室からつないでいきます。調子を崩したときだけでなく、崩さないための相談も含めて、大きな家族のように頼ってもらえる場所でありたいと思っています。
+              </p>
+            </div>
+          </div>
+        </section>
       </main>
 
       {/* フッター */}

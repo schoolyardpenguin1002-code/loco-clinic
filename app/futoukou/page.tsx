@@ -378,6 +378,21 @@ export default function FutoukouPage() {
             </p>
           </div>
         </section>
+
+        {/* 8. この外来が、めざしているもの */}
+        <section className="px-6" style={{ paddingTop: "120px", paddingBottom: "120px" }}>
+          <div className="mx-auto w-full max-w-2xl">
+            <Heading en="VISION">この外来が、めざしているもの</Heading>
+            <div className="font-light leading-[2.1]">
+              <p>
+                不登校のご家庭は、孤立しやすいものです。学校との連絡、毎朝のやりとり、きょうだいのこと。全部を家の中だけで抱えて、親御さんのほうが先に参ってしまう。それがいちばん心配です。
+              </p>
+              <p>
+                この外来は、医療だけで何とかしようとは考えていません。診察では食事や眠りの話をたくさんしますし、学校や、地域の居場所、フリースクール、支援者のみなさんと手を分け合いながら、ご家族のまわりに頼れる人と場所を少しずつ増やしていきます。大きな家族がひとつ増えた、くらいの気持ちで使ってもらえる場所でありたいと思っています。
+              </p>
+            </div>
+          </div>
+        </section>
       </main>
 
       {/* フッター */}
