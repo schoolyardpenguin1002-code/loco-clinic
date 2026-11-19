@@ -203,6 +203,14 @@ export default function MentalPage() {
                 不眠・眠りの相談について、くわしくはこちら →
               </Link>
             </p>
+            <p className="mt-5 text-center text-[14px] font-light">
+              <Link
+                href="/mental/takasaki"
+                className="text-[#3e7a52] underline underline-offset-4"
+              >
+                高崎で心療内科をお探しの方へ →
+              </Link>
+            </p>
             <p className="mt-6 text-center text-[14px] font-light text-[#8a7a55]">
               お子さんの発達・不登校のご相談は{" "}
               <Link href="/" className="text-[#3e7a52] underline underline-offset-4">

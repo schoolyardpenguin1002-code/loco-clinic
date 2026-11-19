@@ -11,7 +11,16 @@ export const metadata: Metadata = {
 };
 
 const CHANNELS = ["line", "web"] as const;
-const FROMS = ["top", "mental", "sleep", "documents", "morning", "header"] as const;
+const FROMS = [
+  "top",
+  "mental",
+  "sleep",
+  "documents",
+  "morning",
+  "header",
+  "takasaki",
+  "futoukou",
+] as const;
 
 export function generateStaticParams() {
   return CHANNELS.flatMap((channel) => FROMS.map((from) => ({ channel, from })));
