@@ -373,6 +373,13 @@ export default function FutoukouPage() {
                 className="text-[#3e7a52] underline underline-offset-4"
               >
                 朝・眠りの相談
+              </Link>
+              を、家から出られない状態が続いている方のご相談は{" "}
+              <Link
+                href="/hikikomori"
+                className="text-[#3e7a52] underline underline-offset-4"
+              >
+                ひきこもりの相談
               </Link>{" "}
               をご覧ください。
             </p>

@@ -616,6 +616,20 @@ export default function Home() {
             <p>ロコクリニック｜〒370-0005 群馬県高崎市浜尻町209-5</p>
             <p className="mt-3">
               <Link
+                href="/futoukou"
+                className="underline underline-offset-4 hover:text-white/80"
+              >
+                不登校の相談
+              </Link>
+              <span className="mx-3">|</span>
+              <Link
+                href="/hikikomori"
+                className="underline underline-offset-4 hover:text-white/80"
+              >
+                ひきこもりの相談
+              </Link>
+              <span className="mx-3">|</span>
+              <Link
                 href="/privacy-policy"
                 className="underline underline-offset-4 hover:text-white/80"
               >
