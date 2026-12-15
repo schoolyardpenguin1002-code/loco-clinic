@@ -630,6 +630,13 @@ export default function Home() {
               </Link>
               <span className="mx-3">|</span>
               <Link
+                href="/recruit"
+                className="underline underline-offset-4 hover:text-white/80"
+              >
+                看護師募集
+              </Link>
+              <span className="mx-3">|</span>
+              <Link
                 href="/privacy-policy"
                 className="underline underline-offset-4 hover:text-white/80"
               >
