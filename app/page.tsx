@@ -73,6 +73,7 @@ const NAV = [
   { name: "支援者の方へ", href: "#supporters" },
   { name: "院長紹介", href: "#doctor" },
   { name: "アクセス", href: "#access" },
+  { name: "看護師募集", href: "/recruit" },
 ];
 
 export default function Home() {
