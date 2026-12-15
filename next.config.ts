@@ -21,11 +21,19 @@ const BEAUTY_PATHS = [
 
 const nextConfig: NextConfig = {
   async redirects() {
-    return BEAUTY_PATHS.map((p) => ({
-      source: `/${p}/:path*`,
-      destination: "/",
-      permanent: true,
-    }));
+    return [
+      ...BEAUTY_PATHS.map((p) => ({
+        source: `/${p}/:path*`,
+        destination: "/",
+        permanent: true,
+      })),
+      // おとなのメンタル外来は閉鎖（2026-12-15 狩野さん指示）。再開の可能性を残し302
+      {
+        source: "/mental/:path*",
+        destination: "/",
+        permanent: false,
+      },
+    ];
   },
   images: {
     remotePatterns: [],

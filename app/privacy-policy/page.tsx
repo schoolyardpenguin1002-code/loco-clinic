@@ -124,7 +124,6 @@ export default function PrivacyPolicyPage() {
       <GairaiHeader
         subtitle="発達障害・不登校のこどもと家族の相談外来"
         nav={[]}
-        cross={{ name: "おとなのメンタル外来", href: "/mental" }}
       />
       <main className="w-full">
         <section className="relative overflow-hidden bg-white px-6 text-center" style={{ paddingTop: "150px", paddingBottom: "80px" }}>

@@ -13,7 +13,7 @@ export default function GairaiHeader({
 }: {
   subtitle: string;
   nav: { name: string; href: string }[];
-  cross: { name: string; href: string };
+  cross?: { name: string; href: string };
 }) {
   const [open, setOpen] = useState(false);
 
@@ -46,12 +46,14 @@ export default function GairaiHeader({
               </a>
             ))}
           </nav>
-          <Link
-            href={cross.href}
-            className="hidden rounded-full border border-[#b9a05a]/60 px-5 py-2.5 text-[12.5px] tracking-wide text-[#8a7a55] transition-colors hover:border-[#b9a05a] hover:text-[#6f4e2f] md:block"
-          >
-            {cross.name}
-          </Link>
+          {cross && (
+            <Link
+              href={cross.href}
+              className="hidden rounded-full border border-[#b9a05a]/60 px-5 py-2.5 text-[12.5px] tracking-wide text-[#8a7a55] transition-colors hover:border-[#b9a05a] hover:text-[#6f4e2f] md:block"
+            >
+              {cross.name}
+            </Link>
+          )}
           <a
             href="/go/line/header"
             target="_blank"
@@ -87,14 +89,16 @@ export default function GairaiHeader({
         </div>
       </div>
       {/* モバイル：もう一方の外来への導線（ヘッダー直下の細い帯） */}
-      <div className="border-t border-[#f0e9dd] bg-[#fffbf6]/90 py-2 text-center md:hidden">
-        <Link
-          href={cross.href}
-          className="text-[12px] tracking-wide text-[#8a7a55]"
-        >
-          {cross.name} →
-        </Link>
-      </div>
+      {cross && (
+        <div className="border-t border-[#f0e9dd] bg-[#fffbf6]/90 py-2 text-center md:hidden">
+          <Link
+            href={cross.href}
+            className="text-[12px] tracking-wide text-[#8a7a55]"
+          >
+            {cross.name} →
+          </Link>
+        </div>
+      )}
       {/* ドロワーメニュー */}
       <div
         className={`overflow-hidden bg-white/95 backdrop-blur-md transition-[max-height] duration-500 xl:hidden ${
@@ -115,15 +119,17 @@ export default function GairaiHeader({
                 </a>
               </li>
             ))}
-            <li>
-              <Link
-                href={cross.href}
-                onClick={() => setOpen(false)}
-                className="block py-4 text-[14px] tracking-[0.15em] text-[#8a7a55]"
-              >
-                {cross.name} →
-              </Link>
-            </li>
+            {cross && (
+              <li>
+                <Link
+                  href={cross.href}
+                  onClick={() => setOpen(false)}
+                  className="block py-4 text-[14px] tracking-[0.15em] text-[#8a7a55]"
+                >
+                  {cross.name} →
+                </Link>
+              </li>
+            )}
           </ul>
           <a
             href="/go/line/header"

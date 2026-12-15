@@ -260,13 +260,6 @@ export default function MorningPage() {
               <Link href="/" className="text-[#3e7a52] underline underline-offset-4">
                 こどもと家族の相談外来
               </Link>{" "}
-              を、大人の不眠のご相談は{" "}
-              <Link
-                href="/mental/sleep"
-                className="text-[#3e7a52] underline underline-offset-4"
-              >
-                不眠・眠りの相談
-              </Link>{" "}
               をご覧ください。
             </p>
           </div>
@@ -321,13 +314,7 @@ export default function MorningPage() {
               >
                 こどもと家族の相談外来
               </Link>
-              <span className="mx-3">|</span>
-              <Link
-                href="/mental"
-                className="underline underline-offset-4 hover:text-white/80"
-              >
-                こころとくらしの相談外来
-              </Link>
+
               <span className="mx-3">|</span>
               <Link
                 href="/privacy-policy"

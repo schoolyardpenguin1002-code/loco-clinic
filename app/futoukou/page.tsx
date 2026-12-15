@@ -451,13 +451,7 @@ export default function FutoukouPage() {
               >
                 こどもと家族の相談外来
               </Link>
-              <span className="mx-3">|</span>
-              <Link
-                href="/mental"
-                className="underline underline-offset-4 hover:text-white/80"
-              >
-                こころとくらしの相談外来
-              </Link>
+
               <span className="mx-3">|</span>
               <Link
                 href="/privacy-policy"

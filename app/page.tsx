@@ -81,7 +81,6 @@ export default function Home() {
       <GairaiHeader
         subtitle="発達障害・不登校のこどもと家族の相談外来｜群馬県高崎市"
         nav={NAV}
-        cross={{ name: "おとなのメンタル外来", href: "/mental" }}
       />
 
       <main className="w-full">
@@ -414,25 +413,6 @@ export default function Home() {
         </section>
 
         {/* 7. おとなの方へ */}
-        <section
-          className="bg-white px-6"
-          style={{ paddingTop: "120px", paddingBottom: "120px" }}
-        >
-          <div className="mx-auto w-full max-w-2xl text-center">
-            <Heading en="FOR ADULTS">おとなの方へ</Heading>
-            <p className="font-light leading-[2.1] text-left">
-              眠れない、朝がつらい、休職を考えている──働く方のメンタル不調のご相談は、こころとくらしの相談外来でお受けしています。オンライン診療に対応し、休職の診断書や傷病手当金などの書類作成も行っています。
-            </p>
-            <div className="mt-12">
-              <Link
-                href="/mental"
-                className="inline-block border border-[#6f4e2f] px-12 py-5 text-[15.5px] tracking-[0.2em] transition-all duration-500 hover:bg-[#6f4e2f] hover:text-white"
-              >
-                こころとくらしの相談外来へ
-              </Link>
-            </div>
-          </div>
-        </section>
 
         {/* 8. 支援者の方へ */}
         <section
@@ -635,13 +615,6 @@ export default function Home() {
             </p>
             <p>ロコクリニック｜〒370-0005 群馬県高崎市浜尻町209-5</p>
             <p className="mt-3">
-              <Link
-                href="/mental"
-                className="underline underline-offset-4 hover:text-white/80"
-              >
-                こころとくらしの相談外来（おとな）
-              </Link>
-              <span className="mx-3">|</span>
               <Link
                 href="/privacy-policy"
                 className="underline underline-offset-4 hover:text-white/80"
