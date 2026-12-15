@@ -607,6 +607,31 @@ export default function Home() {
               TEL. 027-395-0443
             </a>
           </div>
+          <div
+            className="border-b border-white/10 px-6 text-center"
+            style={{ paddingTop: "110px", paddingBottom: "110px" }}
+          >
+            <p className="mb-5 text-[12.5px] tracking-[0.35em] text-white/60">
+              RECRUIT
+            </p>
+            <p
+              className="mb-8 text-2xl font-light leading-[1.9] tracking-[0.14em] md:text-3xl"
+              style={SERIF}
+            >
+              看護師募集
+            </p>
+            <p className="mx-auto mb-12 max-w-xl text-base font-light leading-[2.1] text-white/75">
+              精神科訪問看護ステーションりたのわ（高崎・前橋）で、
+              <br className="hidden sm:block" />
+              一緒に働く看護師を探しています。
+            </p>
+            <Link
+              href="/recruit"
+              className="inline-block rounded-full border border-white/60 px-14 py-5 text-base font-bold tracking-[0.1em] text-white transition hover:bg-white/10"
+            >
+              募集ページを見る
+            </Link>
+          </div>
           <div className="px-6 py-12 text-center text-xs leading-loose text-white/50">
             <p
               style={SERIF}
